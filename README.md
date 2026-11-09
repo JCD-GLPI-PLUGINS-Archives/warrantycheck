@@ -23,9 +23,9 @@ Warrantycheck est un plugin pour GLPI qui repère les numéros de série cités 
 
 | GLPI | Branche | Version du plugin | Téléchargement |
 |---|---|---|---|
-| 12.0.x | [`GLPI_12`](https://github.com/LRYDark/warrantycheck/tree/GLPI_12) | 1.2.1 | [warrantycheck-GLPI_12-1.2.1](https://github.com/LRYDark/warrantycheck/releases/tag/warrantycheck-GLPI_12-1.2.1) |
-| 11.0 à 11.2 | [`GLPI_11`](https://github.com/LRYDark/warrantycheck/tree/GLPI_11) | 1.1.4 | [warrantycheck-GLPI_11-1.1.4](https://github.com/LRYDark/warrantycheck/releases/tag/warrantycheck-GLPI_11-1.1.4) |
-| 10.0 à 10.2 | [`GLPI_10`](https://github.com/LRYDark/warrantycheck/tree/GLPI_10) | 1.0.9 | [warrantycheck-1.0.9](https://github.com/LRYDark/warrantycheck/releases/tag/warrantycheck-1.0.9) |
+| 12.0.x | [`GLPI_12`](https://github.com/GLPI-JCD-Archives/warrantycheck/tree/GLPI_12) | 1.2.1 | [warrantycheck-GLPI_12-1.2.1](https://github.com/GLPI-JCD-Archives/warrantycheck/releases/tag/warrantycheck-GLPI_12-1.2.1) |
+| 11.0 à 11.2 | [`GLPI_11`](https://github.com/GLPI-JCD-Archives/warrantycheck/tree/GLPI_11) | 1.1.4 | [warrantycheck-GLPI_11-1.1.4](https://github.com/GLPI-JCD-Archives/warrantycheck/releases/tag/warrantycheck-GLPI_11-1.1.4) |
+| 10.0 à 10.2 | [`GLPI_10`](https://github.com/GLPI-JCD-Archives/warrantycheck/tree/GLPI_10) | 1.0.9 | [warrantycheck-1.0.9](https://github.com/GLPI-JCD-Archives/warrantycheck/releases/tag/warrantycheck-1.0.9) |
 
 Prenez la version qui correspond à votre GLPI : une version prévue pour une série de GLPI ne s'installe pas sur une autre.
 
